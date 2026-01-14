@@ -32,3 +32,6 @@ How to Run:
 Example Output:
 File is NOT modified
 File HAS BEEN modified
+<img width="707" height="692" alt="Image" src="https://github.com/user-attachments/assets/f7bcac85-e589-44ba-944e-ad3575174630" />
+<img width="658" height="691" alt="Image" src="https://github.com/user-attachments/assets/fac93d37-8fc7-42f8-acdf-dda0bd2d8ab1" />
+<img width="1258" height="718" alt="Image" src="https://github.com/user-attachments/assets/6ad2c388-3b75-46a4-bd43-185f8876d9bc" />
