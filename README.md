@@ -1,3 +1,15 @@
+COMPANY: CODTECH IT SOLUTIONS
+
+NAME: SOLANKI MAITRY SANJAYKUMAR
+
+INTERN ID: CMJTLT7UC0
+
+DOMAIN: Cyber Security & Ethical Hacking
+
+DURATION: 6 Months
+
+MENTOR: NEELA SANTOSH
+
 FILE INTEGRITY CHECKER
 
 This tool checks whether a file has been modified by comparing hash values.
